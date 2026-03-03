@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Homepage-SavannahStore</title>
+       {% load static %}
+
+    <style>
+        h1{
+            text-align: center;
+            text-decoration-line: underline;
+            color: brown;
+
+
+
+        }
+
+
+
+
+    </style>
+
+</head>
+<body>
+<h1>SavannahStore Web Application.</h1>
+
+<a href="{% url 'services' %}">View services</a>
+<a href="{% url 'gallery' %}">See Products</a>
+
+
+
+<p><span>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusantium aspernatur commodi cum cupiditate dolorum, eos fuga harum incidunt maiores necessitatibus numquam placeat possimus quisquam, sed sint tempora veniam veritatis voluptatem?</span><span>Architecto asperiores deserunt distinctio dolorem doloribus ducimus eum facere harum, id itaque magnam minima nobis provident quasi quia quidem quisquam quo, quos ratione ut vel velit veritatis, voluptates! Delectus, fugiat!</span></p>
+
+<img src="{% static 'assets/gwanda1.jpeg' %}" alt="">
+<img src="{% static 'assets/gwanda2.jpeg' %}" alt="">
+<img src="{% static 'assets/gwanda3.jpeg' %}" alt="">
+<img src="{% static 'assets/gwanda4.jpeg' %}" alt="">
+</body>
+</html>
